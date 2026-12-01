@@ -1,6 +1,8 @@
 # --- build output -----------------------------------------------------------
 android/build/
 android/assets/
+android-native/build/
+android-native/assets/openings.json
 desktop/web/
 desktop/web.zip
 desktop/bin/
